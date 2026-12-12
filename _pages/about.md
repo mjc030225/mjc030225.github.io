@@ -42,19 +42,38 @@ My research interests lie in **visual generation**, **multimodal large language 
 </div>
 </div>
 
-### Under Review
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/socialcoact.jpg' alt="SocialCoAct" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-- **[SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots](https://arxiv.org/abs/2610.24559)** <span class="pub-tag">Under Review</span>  
-  **Jiancong Ma**, Kun Li, Jin Jiang, Shengcai Liao  
-  [arXiv](https://arxiv.org/abs/2610.24559)
+[SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots](https://arxiv.org/abs/2610.24559)
 
-- **[Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot](https://arxiv.org/abs/2610.06153)** <span class="pub-tag">Under Review</span>  
-  Jin Jiang, Kun Li, **Jiancong Ma**, Shengcai Liao  
-  [arXiv](https://arxiv.org/abs/2610.06153)
+**Jiancong Ma**, Kun Li, Jin Jiang, Shengcai Liao
 
-- **[LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678)** <span class="pub-tag">Under Review</span>  
-  Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, Fulong Liu, Yuyao Zhu, **Jiancong Ma**, Jiacheng Yang, Guanyu Cai, Quanbao Lin, Zhongshan Liu, Ru Ying, Ping Luo, Xiaokang Yang, Liang Xu, Yichao Yan, Yao Mu  
-  [arXiv](https://arxiv.org/abs/2612.01678)
+[**arXiv**](https://arxiv.org/abs/2610.24559)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/trabot.jpg' alt="TRABot" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot](https://arxiv.org/abs/2610.06153)
+
+Jin Jiang, Kun Li, **Jiancong Ma**, Shengcai Liao
+
+[**arXiv**](https://arxiv.org/abs/2610.06153)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/locoman.jpg' alt="LocoMan" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678)
+
+Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, Fulong Liu, Yuyao Zhu, **Jiancong Ma**, Jiacheng Yang, Guanyu Cai, Quanbao Lin, Zhongshan Liu, Ru Ying, Ping Luo, Xiaokang Yang, Liang Xu, Yichao Yan, Yao Mu
+
+[**arXiv**](https://arxiv.org/abs/2612.01678)
+</div>
+</div>
 
 # 📖 Education
 
