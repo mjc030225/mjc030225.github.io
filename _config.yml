@@ -7,8 +7,8 @@
 
 # Site Settings
 title                    : "Jiancong Ma"
-description              : "To make a positive impact on society."
-repository               : "mjc030225/acad-homepage.github.io"
+description              : "M.Sc. student at the United Arab Emirates University, working on visual generation, multimodal LLMs, and embodied agents. To make a positive impact on society."
+repository               : "mjc030225/mjc030225.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jiancong Ma"
   avatar           : "images/mjc.png"
-  bio              : "United Arab Emirates University"
+  bio              : "M.Sc. Student, United Arab Emirates University"
   location         : "Al Ain, Abu Dhabi, UAE"
   employer         :
   pubmed           : 

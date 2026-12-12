@@ -16,24 +16,20 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-# 👋 Hi, about me
-This is Jiancong Ma from Nanjing, Jiangsu Province, China.
+# 👋 About Me
 
-I received my B.Eng degree in Electronic and Information Engineering from Northwestern Polytechnical University (NPU), Xi’an, Shaanxi Province, China, under the supervision of [**Dr. Bo Li**](https://teacher.nwpu.edu.cn/libo.html).  
+I am a second-year M.Sc. student at the [**United Arab Emirates University (UAEU)**](https://www.uaeu.ac.ae/), Al Ain, UAE, advised by [**Dr. Shengcai Liao**](https://shengcailiao.github.io) (IEEE/IAPR Fellow). I come from Nanjing, Jiangsu Province, China, and received my B.Eng. degree in Electronic and Information Engineering from [**Northwestern Polytechnical University (NPU)**](https://www.nwpu.edu.cn/), Xi'an, China, in 2025, under the supervision of [**Dr. Bo Li**](https://teacher.nwpu.edu.cn/libo.html).
 
-I am currently 2nd year Master student, pursuing my M.Sc degree at the United Arab Emirates University (UAEU), Al Ain, UAE, under the supervision of [**Dr. Shengcai Liao**](https://shengcailiao.github.io), **IEEE/IAPR Fellow**. 
-
----
-During my undergraduate studies, I engaged in research on remote sensing image processing and computer vision. Currently, my research interests lie in *visual generation* and *multimodal large language models* **(MLLMs)**. 
+My research interests lie in **visual generation**, **multimodal large language models (MLLMs)**, and embodied multimodal agents such as humanoid robots. During my undergraduate studies I worked on remote sensing image processing and change detection.
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-9cf?logo=google-scholar&labelColor=f6f6f6&style=flat)](https://scholar.google.com/citations?user=8rInnIIAAAAJ)
 
-
-
 # 🔥 News
-**[2025.07]** One paper is accepted by JSTARS 2025!
+- **[2026.12]** **LocoMan**, a large-scale dataset and benchmark for whole-body humanoid loco-manipulation, is released on arXiv.
+- **[2026.10]** Two papers on VLM-based humanoid social interaction are released on arXiv: **SocialCoAct** and **TRAbot**.
+- **[2025.07]** One paper is accepted by IEEE JSTARS 2025!
 
-# 📝 Publications 
+# 📝 Publications
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">JSTARS 2025</div><img src='images/MPD.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -43,15 +39,27 @@ During my undergraduate studies, I engaged in research on remote sensing image p
 **Jiancong Ma**, Bo Li, Hanxi Li, Siying Meng, Ruitao Lu, Shaohui Mei
 
 [**Code Repo**](https://github.com/Band-127/Pyramid-Mamba-CD) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
--  
 </div>
 </div>
 
+### Under Review
 
-# 📖 Educations
-- *2021.09 - 2025.06*, School of Electronic and Information, Northwestern Polytechnical University, Xi'an, China.
+- **[SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots](https://arxiv.org/abs/2610.24559)** <span class="pub-tag">Under Review</span>  
+  **Jiancong Ma**, Kun Li, Jin Jiang, Shengcai Liao  
+  [arXiv](https://arxiv.org/abs/2610.24559)
 
-- *2025.08 - (now)*, College of Information Technology, United Arab Emirates University, Al Ain, UAE.
+- **[Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot](https://arxiv.org/abs/2610.06153)** <span class="pub-tag">Under Review</span>  
+  Jin Jiang, Kun Li, **Jiancong Ma**, Shengcai Liao  
+  [arXiv](https://arxiv.org/abs/2610.06153)
+
+- **[LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678)** <span class="pub-tag">Under Review</span>  
+  Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, Fulong Liu, Yuyao Zhu, **Jiancong Ma**, Jiacheng Yang, Guanyu Cai, Quanbao Lin, Zhongshan Liu, Ru Ying, Ping Luo, Xiaokang Yang, Liang Xu, Yichao Yan, Yao Mu  
+  [arXiv](https://arxiv.org/abs/2612.01678)
+
+# 📖 Education
+
+- *2025.08 - present*, M.Sc., College of Information Technology, United Arab Emirates University, Al Ain, UAE.
+- *2021.09 - 2025.06*, B.Eng. in Electronic and Information Engineering, Northwestern Polytechnical University, Xi'an, China.
 
 <!-- # 💻 Internships -->
 <!-- - *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
